@@ -93,7 +93,9 @@ export const experience: Experience[] = [
     tags: ['Product', 'Education'],
     highlights: [
       'Created a web-based education platform using synthetic 3D heart models with known physiological values to generate echo cases, structured assessments and feedback.',
-      'Built practice and assessment modules, user accounts and progress tracking; early launch generated 112 accounts and approximately 2,370 case openings in its first four calendar days.',
+      'Five training modules: LV function, RV function, valves (mitral, aortic, tricuspid and pulmonary), stress echo, and interactive TOE and ICE simulator labs, with practice and assessment modes, user accounts and progress tracking.',
+      'Grew to more than 820 free accounts and over 8,000 completed cases by December 2026, with over 500 learners active each month; the launch drew 112 accounts in its first four days.',
+      'Runs @echowizard_app on Instagram, a daily echo quiz drawn from the simulators, now followed by more than 4,000 people.',
     ],
   },
   {
@@ -299,6 +301,7 @@ export const publication = {
 }
 
 export const conferences = [
+  'PCR London Valves 2026',
   'ESC Congress 2025',
   'PCR London Valves 2023',
   'EACVI — Best of Imaging 2022',
@@ -349,7 +352,7 @@ export const projects = [
     id: 'echowizard',
     label: 'Flagship project · Launched Oct 2026',
     title: 'Echo Wizard — Echocardiography simulation and assessment',
-    desc: 'Created a web-based education platform using synthetic 3D heart models with known physiological values to generate echo cases, structured assessments and feedback. Built practice and assessment modules, user accounts and progress tracking; early launch generated 112 accounts and approximately 2,370 case openings in its first four calendar days.',
+    desc: 'Created a web-based education platform using synthetic 3D heart models with known physiological values to generate echo cases, structured assessments and feedback. Five modules cover LV and RV function, all four valves, stress echo, and interactive TOE and ICE simulator labs. Since launch it has grown to more than 820 free accounts and over 8,000 completed cases, with over 500 learners active each month and a daily Instagram quiz (@echowizard_app) followed by more than 4,000 people.',
     href: 'https://echo-wizard.com',
     linkText: 'echo-wizard.com',
     status: 'Live',
