@@ -94,7 +94,7 @@ export const experience: Experience[] = [
     highlights: [
       'Created a web-based education platform using synthetic 3D heart models with known physiological values to generate echo cases, structured assessments and feedback.',
       'Five training modules: LV function, RV function, valves (mitral, aortic, tricuspid and pulmonary), stress echo, and interactive TOE and ICE simulator labs, with practice and assessment modes, user accounts and progress tracking.',
-      'Grew to more than 820 free accounts and over 8,000 completed cases by December 2026, with over 500 learners active each month; the launch drew 112 accounts in its first four days.',
+      'Grew to over 800 users and over 500 monthly active users by December 2026, with more than 8,000 completed cases; the launch drew 112 accounts in its first four days.',
       'Runs @echowizard_app on Instagram, a daily echo quiz drawn from the simulators, now followed by more than 4,000 people.',
     ],
   },
@@ -352,7 +352,7 @@ export const projects = [
     id: 'echowizard',
     label: 'Flagship project · Launched Oct 2026',
     title: 'Echo Wizard — Echocardiography simulation and assessment',
-    desc: 'Created a web-based education platform using synthetic 3D heart models with known physiological values to generate echo cases, structured assessments and feedback. Five modules cover LV and RV function, all four valves, stress echo, and interactive TOE and ICE simulator labs. Since launch it has grown to more than 820 free accounts and over 8,000 completed cases, with over 500 learners active each month and a daily Instagram quiz (@echowizard_app) followed by more than 4,000 people.',
+    desc: 'Created a web-based education platform using synthetic 3D heart models with known physiological values to generate echo cases, structured assessments and feedback. Five modules cover LV and RV function, all four valves, stress echo, and interactive TOE and ICE simulator labs. Since launch it has grown to over 800 users and over 500 monthly active users, with more than 8,000 completed cases and a daily Instagram quiz (@echowizard_app) followed by more than 4,000 people.',
     href: 'https://echo-wizard.com',
     linkText: 'echo-wizard.com',
     status: 'Live',
